@@ -1,0 +1,9 @@
+__pycache__/
+*.py[cod]
+*.pyo
+.venv/
+venv/
+# ข้อมูลรันไทม์ (สร้างเองตอนใช้งาน)
+nicknames.json
+layout.json
+codes_cache.json
